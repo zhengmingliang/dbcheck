@@ -1290,7 +1290,7 @@
 
       return h(
         'div',
-        { className: 'db-drawer-mask', onClick: props.onClose },
+        { className: 'db-drawer-mask' },
         h(
           'aside',
           { className: 'db-drawer', onClick: (event) => event.stopPropagation() },
@@ -1900,7 +1900,7 @@
 
       return h(
         'div',
-        { className: 'db-mask', onClick: props.onClose },
+        { className: 'db-mask' },
         h(
           'div',
           { className: 'db-dialog', role: 'dialog', 'aria-modal': 'true', onClick: (event) => event.stopPropagation() },
@@ -3032,7 +3032,7 @@
 
       return h(
         'div',
-        { className: 'db-mask', onClick: props.onClose },
+        { className: 'db-mask' },
         h(
           'div',
           { className: 'db-dialog', role: 'dialog', 'aria-modal': 'true', onClick: (event) => event.stopPropagation() },
