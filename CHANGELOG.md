@@ -1,5 +1,14 @@
 # 更新记录
 
+## v0.3.0
+
+新增独立版运行方式：不用装 DSH，起一个普通 Node 服务、用浏览器打开即可，功能与插件版一致。
+
+- 新增独立版：`npm install && npm run standalone`，浏览器打开 `http://localhost:3000`；API 复用插件的 `route()`、前端复用同一个 React 面板，业务逻辑零重写；可用 `PORT` / `HOST` / `DSH_DBCHECK_DIR` / `DSH_DBCHECK_CHROME` 配置。详见 `STANDALONE.md`。
+- 独立版自动探测 OpenSSL 3 旧加密算法是否可用，达梦 DM8 连接所需时自动以 `--openssl-legacy-provider` 重启，解决 `[6071] 消息加密失败 error:0308010C`；可用 `DSH_DBCHECK_NO_LEGACY=1` 关闭。
+- 修复弹窗交互：风险详情抽屉与各类弹窗不再因点击遮罩空白处而自动关闭，关闭按钮与 Esc 保持可用；独立版主题按钮层级下调，避免遮挡抽屉关闭按钮。
+- `index.js` 导出 `route()` / `runScheduled()`，DSH 插件行为保持兼容；原有自检全部通过。
+
 ## v0.2.4
 
 整体按中后台工作台重做界面，功能、规则与接口不变。
