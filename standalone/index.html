@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数据库巡检 · 独立版</title>
+<style>
+  html, body { margin: 0; height: 100%; }
+  body {
+    background: #f0f2f5;
+    font-family: "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  }
+  body[data-theme="dark"] { background: #15171c; }
+  #root { height: 100vh; }
+  /* 顶层明暗切换按钮，固定在右上角。
+     z-index 需低于面板遮罩（抽屉 55 / 弹窗 60），否则会盖住弹窗右上角的关闭按钮。 */
+  #theme-toggle {
+    position: fixed;
+    top: 12px;
+    right: 12px;
+    z-index: 50;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid rgba(128,128,128,.35);
+    background: rgba(255,255,255,.85);
+    color: #333;
+    font-size: 16px;
+    line-height: 32px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0,0,0,.12);
+  }
+  body[data-theme="dark"] #theme-toggle { background: #1d2027; color: #e8eaed; }
+</style>
+</head>
+<body>
+  <div id="root"></div>
+  <button id="theme-toggle" title="切换明暗主题">🌙</button>
+  <script src="./app.bundle.js"></script>
+</body>
+</html>

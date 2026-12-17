@@ -349,7 +349,7 @@ async function executeJob(job, source, persist, extra = null) {
  * @param {object} schedule 计划
  * @returns {Promise<void>} 完成
  */
-async function runScheduled(schedule) {
+export async function runScheduled(schedule) {
   const source = getSource(schedule.sourceId)
   const extra = { trigger: 'schedule', scheduleId: schedule.id }
   const begin = Date.now()
@@ -388,7 +388,7 @@ let ctx_logger = null
  * @param {URL} url 解析后的地址
  * @param {string} rest 前缀后的路径
  */
-async function route(ctx, req, res, url, rest) {
+export async function route(ctx, req, res, url, rest) {
   const method = (req.method ?? 'GET').toUpperCase()
 
   if (rest === '/api/meta') {

@@ -3,6 +3,9 @@ node_modules/
 
 # 预览与构建中间产物（npm run preview 可重新生成）
 .preview/
+# 独立版前端产物（npm run build:standalone 可重新生成）
+standalone/app.bundle.js
+standalone/.client-module.js
 *.tmp
 *.bak
 *.db
